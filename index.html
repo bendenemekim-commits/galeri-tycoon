@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0d0f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Galeri Tycoon</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="logo">GALERİ <span>TYCOON</span></div>
+    <div class="chip" id="topMoney">0 ₺</div>
+  </header>
+
+  <main>
+    <section id="view-home" class="view active"></section>
+    <section id="view-market" class="view"></section>
+    <section id="view-garage" class="view"></section>
+    <section id="view-profile" class="view"></section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="nav-btn active" data-action="go" data-view="home"><span>🏠</span>Ana Sayfa</button>
+    <button class="nav-btn" data-action="go" data-view="market"><span>🛒</span>Araç Pazarı</button>
+    <button class="nav-btn" data-action="go" data-view="garage"><span>🏢</span>Galerim</button>
+    <button class="nav-btn" data-action="go" data-view="profile"><span>👤</span>Profil</button>
+  </nav>
+</div>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-box">
+    <div class="modal-icon" id="tutIcon"></div>
+    <h2 id="tutTitle"></h2>
+    <p id="tutText"></p>
+    <div class="dots" id="tutDots"></div>
+    <div class="row">
+      <button class="btn ghost" data-action="tskip">Geç</button>
+      <button class="btn gold" id="tutNext" data-action="tnext">İleri</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
